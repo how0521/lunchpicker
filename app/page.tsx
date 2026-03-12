@@ -105,7 +105,7 @@ export default function Home() {
       </div>
 
       {/* 餐廳清單 */}
-      <div className="w-full max-w-md bg-white rounded-2xl shadow-sm border border-orange-100 mb-8 overflow-hidden">
+      <div className="w-full max-w-md bg-white rounded-2xl shadow-sm border border-orange-100 mb-8 overflow-y-auto max-h-64">
         {restaurants.length === 0 ? (
           <p className="text-center text-gray-300 py-10 text-sm">還沒有餐廳，快新增幾個吧！</p>
         ) : (
